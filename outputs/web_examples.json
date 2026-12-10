@@ -1,0 +1,258 @@
+[
+ {
+  "category": "both_correct",
+  "headline": "lin-manuel miranda and the rock made a musical parody about millennials",
+  "label": 0,
+  "p_rnn": 0.0034,
+  "p_lstm": 0.0004,
+  "note": "strong lexical/stylistic cues shared by both models (e.g. Onion-style phrasing)"
+ },
+ {
+  "category": "both_correct",
+  "headline": "why i went to the paris climate talks",
+  "label": 0,
+  "p_rnn": 0.0033,
+  "p_lstm": 0.0005,
+  "note": "strong lexical/stylistic cues shared by both models (e.g. Onion-style phrasing)"
+ },
+ {
+  "category": "both_correct",
+  "headline": "what you should know before making a major life change",
+  "label": 0,
+  "p_rnn": 0.0035,
+  "p_lstm": 0.0004,
+  "note": "strong lexical/stylistic cues shared by both models (e.g. Onion-style phrasing)"
+ },
+ {
+  "category": "both_correct",
+  "headline": "the best and worst movies of 2015",
+  "label": 0,
+  "p_rnn": 0.0035,
+  "p_lstm": 0.0004,
+  "note": "strong lexical/stylistic cues shared by both models (e.g. Onion-style phrasing)"
+ },
+ {
+  "category": "both_correct",
+  "headline": "how caitlyn jenner is helping me be a better me",
+  "label": 0,
+  "p_rnn": 0.0038,
+  "p_lstm": 0.0002,
+  "note": "strong lexical/stylistic cues shared by both models (e.g. Onion-style phrasing)"
+ },
+ {
+  "category": "both_correct",
+  "headline": "i need feminism, so why do some feminists exclude me?",
+  "label": 0,
+  "p_rnn": 0.0036,
+  "p_lstm": 0.0004,
+  "note": "strong lexical/stylistic cues shared by both models (e.g. Onion-style phrasing)"
+ },
+ {
+  "category": "both_correct",
+  "headline": "here's what cops and their supporters are saying about the sandra bland arrest video",
+  "label": 0,
+  "p_rnn": 0.0034,
+  "p_lstm": 0.0007,
+  "note": "strong lexical/stylistic cues shared by both models (e.g. Onion-style phrasing); 2 out-of-vocabulary tokens hide possible cues"
+ },
+ {
+  "category": "both_correct",
+  "headline": "pregnant kim kardashian and kylie jenner rock sister crop tops",
+  "label": 0,
+  "p_rnn": 0.0038,
+  "p_lstm": 0.0006,
+  "note": "strong lexical/stylistic cues shared by both models (e.g. Onion-style phrasing)"
+ },
+ {
+  "category": "lstm_only",
+  "headline": "'the president show' sends 'trump' to boot camp with transgender soldiers",
+  "label": 0,
+  "p_rnn": 0.8967,
+  "p_lstm": 0.0699,
+  "note": "gated memory carried earlier context to the end; the RNN's state drifted; 2 out-of-vocabulary tokens hide possible cues"
+ },
+ {
+  "category": "lstm_only",
+  "headline": "meryl streep and tom hanks have too much fun playing each other's characters",
+  "label": 0,
+  "p_rnn": 0.898,
+  "p_lstm": 0.0848,
+  "note": "gated memory carried earlier context to the end; the RNN's state drifted"
+ },
+ {
+  "category": "lstm_only",
+  "headline": "florida police warn public against taking law into own hands unless it's that law specifically designed for you to do that",
+  "label": 1,
+  "p_rnn": 0.1674,
+  "p_lstm": 0.9804,
+  "note": "gated memory carried earlier context to the end; the RNN's state drifted; long headline: the RNN's final state is dominated by the last few words"
+ },
+ {
+  "category": "lstm_only",
+  "headline": "sushi-themed kitkats are coming to japan for valentine's day",
+  "label": 0,
+  "p_rnn": 0.807,
+  "p_lstm": 0.0732,
+  "note": "gated memory carried earlier context to the end; the RNN's state drifted; 2 out-of-vocabulary tokens hide possible cues"
+ },
+ {
+  "category": "lstm_only",
+  "headline": "bob corker accuses wolf blitzer of 'having a great time' pressing him about tax bill vote",
+  "label": 0,
+  "p_rnn": 0.9288,
+  "p_lstm": 0.2077,
+  "note": "gated memory carried earlier context to the end; the RNN's state drifted; 3 out-of-vocabulary tokens hide possible cues; long headline: the RNN's final state is dominated by the last few words"
+ },
+ {
+  "category": "lstm_only",
+  "headline": "gordon ramsay's 5 basic cooking lessons involve no anger, lots of helpful tips",
+  "label": 0,
+  "p_rnn": 0.7369,
+  "p_lstm": 0.0181,
+  "note": "gated memory carried earlier context to the end; the RNN's state drifted; 2 out-of-vocabulary tokens hide possible cues"
+ },
+ {
+  "category": "lstm_only",
+  "headline": "34 perfectly snarky tweets about 'the bachelor,' episode 3",
+  "label": 0,
+  "p_rnn": 0.915,
+  "p_lstm": 0.1991,
+  "note": "gated memory carried earlier context to the end; the RNN's state drifted"
+ },
+ {
+  "category": "lstm_only",
+  "headline": "trump rebuffs his opioid task force, declines to declare state of emergency",
+  "label": 0,
+  "p_rnn": 0.9054,
+  "p_lstm": 0.1954,
+  "note": "gated memory carried earlier context to the end; the RNN's state drifted; 2 out-of-vocabulary tokens hide possible cues"
+ },
+ {
+  "category": "rnn_only",
+  "headline": "tired but changed-for-the-better friends meet at bar to discuss their thematically linked days",
+  "label": 1,
+  "p_rnn": 0.9488,
+  "p_lstm": 0.0318,
+  "note": "LSTM missed it - likely over-fitting to a misleading word; a useful counter-example; long headline: the RNN's final state is dominated by the last few words"
+ },
+ {
+  "category": "rnn_only",
+  "headline": "ted cruz makes it too easy to point out the hypocrisy of his latest campaign ad",
+  "label": 0,
+  "p_rnn": 0.0871,
+  "p_lstm": 0.9534,
+  "note": "LSTM missed it - likely over-fitting to a misleading word; a useful counter-example; long headline: the RNN's final state is dominated by the last few words"
+ },
+ {
+  "category": "rnn_only",
+  "headline": "before-and-after airbrushing image alerts fashion industry to evil of its ways",
+  "label": 1,
+  "p_rnn": 0.8227,
+  "p_lstm": 0.0105,
+  "note": "LSTM missed it - likely over-fitting to a misleading word; a useful counter-example; 2 out-of-vocabulary tokens hide possible cues"
+ },
+ {
+  "category": "rnn_only",
+  "headline": "report: we don't make any money if you don't click the fucking link",
+  "label": 1,
+  "p_rnn": 0.8075,
+  "p_lstm": 0.0055,
+  "note": "LSTM missed it - likely over-fitting to a misleading word; a useful counter-example"
+ },
+ {
+  "category": "rnn_only",
+  "headline": "new york times seeks court order to remove tuesdays with morrie from bestseller list",
+  "label": 1,
+  "p_rnn": 0.8741,
+  "p_lstm": 0.0793,
+  "note": "LSTM missed it - likely over-fitting to a misleading word; a useful counter-example; 3 out-of-vocabulary tokens hide possible cues"
+ },
+ {
+  "category": "rnn_only",
+  "headline": "william barr assures senate he will let donald trump finish his job without any interference",
+  "label": 1,
+  "p_rnn": 0.9122,
+  "p_lstm": 0.119,
+  "note": "LSTM missed it - likely over-fitting to a misleading word; a useful counter-example; long headline: the RNN's final state is dominated by the last few words"
+ },
+ {
+  "category": "rnn_only",
+  "headline": "undercurrent of inequality and fear roiling just beneath surface of '50s-themed diner",
+  "label": 1,
+  "p_rnn": 0.8793,
+  "p_lstm": 0.091,
+  "note": "LSTM missed it - likely over-fitting to a misleading word; a useful counter-example; 4 out-of-vocabulary tokens hide possible cues"
+ },
+ {
+  "category": "rnn_only",
+  "headline": "a ray of hope for lesbian veteran denied burial next to wife?",
+  "label": 0,
+  "p_rnn": 0.0135,
+  "p_lstm": 0.7787,
+  "note": "LSTM missed it - likely over-fitting to a misleading word; a useful counter-example"
+ },
+ {
+  "category": "both_wrong",
+  "headline": "this the fuck harness sex shop worker has at home",
+  "label": 1,
+  "p_rnn": 0.0109,
+  "p_lstm": 0.0014,
+  "note": "irony needs world knowledge or is label-noisy; neither model has more than surface cues"
+ },
+ {
+  "category": "both_wrong",
+  "headline": "trump retweets video from anti-muslim hate group",
+  "label": 1,
+  "p_rnn": 0.0082,
+  "p_lstm": 0.0071,
+  "note": "irony needs world knowledge or is label-noisy; neither model has more than surface cues"
+ },
+ {
+  "category": "both_wrong",
+  "headline": "christianity: is your family at risk?",
+  "label": 1,
+  "p_rnn": 0.01,
+  "p_lstm": 0.0061,
+  "note": "irony needs world knowledge or is label-noisy; neither model has more than surface cues; very short headline: little context to exploit"
+ },
+ {
+  "category": "both_wrong",
+  "headline": "controversial theory suggests aliens may have built ancient egypt's intergalactic spaceport",
+  "label": 1,
+  "p_rnn": 0.0092,
+  "p_lstm": 0.0081,
+  "note": "irony needs world knowledge or is label-noisy; neither model has more than surface cues; 3 out-of-vocabulary tokens hide possible cues"
+ },
+ {
+  "category": "both_wrong",
+  "headline": "politicians ignoring the dangers of jowl implants",
+  "label": 1,
+  "p_rnn": 0.015,
+  "p_lstm": 0.0027,
+  "note": "irony needs world knowledge or is label-noisy; neither model has more than surface cues; 2 out-of-vocabulary tokens hide possible cues"
+ },
+ {
+  "category": "both_wrong",
+  "headline": "comey: 'what can i say, i'm just a catty bitch from new jersey and i live for drama'",
+  "label": 1,
+  "p_rnn": 0.0138,
+  "p_lstm": 0.0046,
+  "note": "irony needs world knowledge or is label-noisy; neither model has more than surface cues; 2 out-of-vocabulary tokens hide possible cues; long headline: the RNN's final state is dominated by the last few words"
+ },
+ {
+  "category": "both_wrong",
+  "headline": "man surprises girlfriend by drawing them in different animation styles",
+  "label": 0,
+  "p_rnn": 0.9834,
+  "p_lstm": 0.9966,
+  "note": "irony needs world knowledge or is label-noisy; neither model has more than surface cues"
+ },
+ {
+  "category": "both_wrong",
+  "headline": "this bus stop must be near culinary school",
+  "label": 1,
+  "p_rnn": 0.0081,
+  "p_lstm": 0.0122,
+  "note": "irony needs world knowledge or is label-noisy; neither model has more than surface cues"
+ }
+]

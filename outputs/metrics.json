@@ -1,0 +1,51 @@
+{
+  "test_size": 4276,
+  "rnn": {
+    "accuracy": 0.8514967259120674,
+    "precision": 0.8263305322128851,
+    "recall": 0.8706345302508608,
+    "f1": 0.8479041916167664,
+    "params": 536961,
+    "best_epoch": 11,
+    "best_val_loss": 0.3522324224034248
+  },
+  "lstm": {
+    "accuracy": 0.8449485500467727,
+    "precision": 0.8286948176583493,
+    "recall": 0.8494835218888342,
+    "f1": 0.8389604080641243,
+    "params": 611457,
+    "best_epoch": 7,
+    "best_val_loss": 0.3506794846267031
+  },
+  "by_length": [
+    {
+      "bucket": "<=8",
+      "n": 1245,
+      "rnn_acc": 0.8177,
+      "lstm_acc": 0.8096
+    },
+    {
+      "bucket": "9-12",
+      "n": 2076,
+      "rnn_acc": 0.8574,
+      "lstm_acc": 0.8555
+    },
+    {
+      "bucket": "13-16",
+      "n": 802,
+      "rnn_acc": 0.8766,
+      "lstm_acc": 0.8603
+    },
+    {
+      "bucket": ">16",
+      "n": 153,
+      "rnn_acc": 0.915,
+      "lstm_acc": 0.9085
+    }
+  ],
+  "n_both_correct": 3421,
+  "n_lstm_only": 192,
+  "n_rnn_only": 220,
+  "n_both_wrong": 443
+}

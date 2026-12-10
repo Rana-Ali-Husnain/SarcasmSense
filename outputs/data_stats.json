@@ -1,0 +1,27 @@
+{
+  "raw_rows": 28619,
+  "columns": [
+    "is_sarcastic",
+    "headline",
+    "article_link"
+  ],
+  "after_empty_removed": 28619,
+  "conflicting_duplicates_dropped": 0,
+  "exact_duplicates_dropped": 116,
+  "clean_rows": 28503,
+  "train_size": 19952,
+  "train_sarcastic_ratio": 0.4754,
+  "val_size": 4275,
+  "val_sarcastic_ratio": 0.4756,
+  "test_size": 4276,
+  "test_sarcastic_ratio": 0.4754,
+  "val_oov_rate": 0.1446,
+  "test_oov_rate": 0.1446,
+  "vocab_size": 8000,
+  "train_unique_words": 25773,
+  "max_len": 19,
+  "train_len_mean": 10.26,
+  "train_len_median": 10.0,
+  "train_len_p95": 16.0,
+  "train_len_max": 152
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SarcasmSense: Basic RNN vs. LSTM</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>SarcasmSense</h1>
+  <p>Detecting verbal irony in news headlines: <b>Basic RNN</b> vs. <b>LSTM</b>, both trained from scratch. Inference runs in your browser.</p>
+</header>
+<main>
+  <section>
+    <h2>Try it</h2>
+    <textarea id="input" rows="2" placeholder="Type a headline, or click an example below..."></textarea>
+    <div class="row"><button id="go">Compare models</button><span id="status" class="muted">Loading models…</span></div>
+    <div id="chips" class="chips"></div>
+    <div class="grid2" id="result" hidden>
+      <div class="card" id="card-rnn"></div>
+      <div class="card" id="card-lstm"></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Held-out test results</h2>
+    <p class="muted" id="testnote"></p>
+    <div class="scroll"><table id="metrics"></table></div>
+    <div class="grid2">
+      <figure><img src="model_data/training_curves.png" alt="Training and validation curves"><figcaption>Training / validation loss and accuracy</figcaption></figure>
+      <figure><img src="model_data/confusion_matrices.png" alt="Confusion matrices"><figcaption>Confusion matrices (test set)</figcaption></figure>
+    </div>
+    <figure class="narrow"><img src="model_data/accuracy_by_length.png" alt="Accuracy by headline length"><figcaption>Accuracy by headline length</figcaption></figure>
+  </section>
+
+  <section>
+    <h2>Real test-set predictions</h2>
+    <div class="tabs" id="tabs"></div>
+    <div class="scroll"><table id="examples"></table></div>
+    <p class="muted">Click a row to load it above.</p>
+  </section>
+</main>
+<footer class="muted">Dataset: Misra, <i>News Headlines Dataset for Sarcasm Detection</i> (Kaggle). Both models use the same split, embedding size, hidden size, optimizer and seed.</footer>
+<script src="app.js"></script>
+</body>
+</html>
