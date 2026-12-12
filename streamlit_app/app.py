@@ -62,3 +62,27 @@ for tab, (cat, name) in zip(st.tabs(list(labels.values())), labels.items()):
         df["true"] = df["label"].map({1: "sarcastic", 0: "genuine"})
         st.dataframe(df[["headline", "true", "p_rnn", "p_lstm", "note"]].rename(
             columns={"p_rnn": "RNN P(sarc)", "p_lstm": "LSTM P(sarc)", "note": "why"}), hide_index=True, use_container_width=True)
+# ---------------- footer: project links (icons) ----------------
+LINKS = {
+    "YouTube": "https://youtu.be/LNJfwhfRZpg",
+    "GitHub": "https://github.com/Rana-Ali-Husnain/SarcasmSense",
+    "LinkedIn": "https://lnkd.in/p/dRWUNF_J",
+    "Presentation": "https://docs.google.com/presentation/d/1S01yVJiopRbJ1vkt-pavm2qCaPk4MQ4y/edit?usp=sharing&ouid=109821129166928634241&rtpof=true&sd=true",
+}
+BADGES = {  # (label, text, colour, logo)
+    "YouTube": ("YouTube", "Watch", "FF0000", "youtube"),
+    "GitHub": ("GitHub", "Code", "181717", "github"),
+    "LinkedIn": ("LinkedIn", "Post", "0A66C2", "linkedin"),
+    "Presentation": ("Presentation", "Slides", "4285F4", "googledrive"),
+}
+st.divider()
+st.subheader("Project links")
+icons = ""
+for key, url in LINKS.items():
+    if url.strip():  # empty link = icon hidden, so no dead buttons
+        label, text_, color, logo = BADGES[key]
+        img = f"https://img.shields.io/badge/{label}-{text_}-{color}?style=for-the-badge&logo={logo}&logoColor=white"
+        icons += f'<a href="{url}" target="_blank" style="margin-right:10px"><img src="{img}" alt="{label}"></a>'
+if icons:
+    st.markdown(icons, unsafe_allow_html=True)
+st.caption("Rana Ali Husnain | SU92-BSCSM-F23-122 | Deep Learning")
